@@ -1,0 +1,22 @@
+### Get Students
+GET http://localhost:4004/odata/v4/student/Students
+
+### Create New Student
+POST http://localhost:4004/odata/v4/student/Students
+Content-Type: application/json
+
+{
+  "Name": "John Doe",
+  "Age": 20,
+  "Department": "Computer Science"
+}
+
+### Update Student
+PATCH http://localhost:4004/odata/v4/student/Students('0ab6ce79-cf6d-449f-998b-a76a84b44f17')
+Content-Type: application/json
+
+{
+  "Name": "John Doe",
+  "Age": 21,
+  "Department": "Computer Science"
+}
